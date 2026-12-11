@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CampusHub</string>
+    <string name="app_tagline">Your Academic &amp; Task Companion</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Auth Strings -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to access your courses and tasks</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="login_button">Sign In</string>
+    <string name="register_prompt">Don\'t have an account? Register</string>
+    <string name="forgot_password_link">Forgot Password?</string>
+    <string name="demo_credentials_hint">Demo: student@campus.edu / Password123</string>
+
+    <!-- Register Strings -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join CampusHub to organize your semester</string>
+    <string name="register_button">Create Account</string>
+    <string name="back_to_login">Already have an account? Sign In</string>
+
+    <!-- Forgot & Reset Password -->
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="forgot_password_subtitle">Enter your registered email to simulate password recovery</string>
+    <string name="send_recovery_button">Verify Email &amp; Continue</string>
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_subtitle">Enter a new strong password for %1$s</string>
+    <string name="new_password_hint">New Password</string>
+    <string name="reset_password_button">Update Password</string>
+
+    <!-- Validation Messages -->
+    <string name="error_empty_name">Please enter your full name</string>
+    <string name="error_empty_email">Please enter your email address</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_empty_password">Please enter a password</string>
+    <string name="error_short_password">Password must be 8+ chars with uppercase, lowercase, and a number (not only numbers)</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_email_exists">An account with this email already exists</string>
+    <string name="error_email_not_found">No account found for this email</string>
+    <string name="msg_register_success">Account created! Please sign in.</string>
+    <string name="msg_recovery_sent">Recovery verified for %1$s</string>
+    <string name="msg_password_updated">Password updated successfully! Please sign in.</string>
+
+    <!-- Dashboard & Navigation -->
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="nav_close">Close navigation drawer</string>
+    <string name="tab_overview">Overview</string>
+    <string name="tab_tasks">Tasks</string>
+    <string name="tab_courses">Courses</string>
+
+    <string name="welcome_user">Hello, %1$s</string>
+    <string name="dashboard_subtitle">Manage your academic modules and deadlines</string>
+
+    <!-- Module Cards (GridLayout) -->
+    <string name="module_tasks">My Tasks</string>
+    <string name="module_courses">Courses</string>
+    <string name="module_add_task">Add Task</string>
+    <string name="module_profile">Profile</string>
+    <string name="module_theme">Toggle Theme</string>
+    <string name="module_about">About App</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Student Profile</string>
+    <string name="profile_role">Undergraduate Student</string>
+    <string name="profile_stats_tasks">Total Tasks: %1$d</string>
+    <string name="profile_stats_completed">Completed: %1$d</string>
+    <string name="logout_button">Log Out</string>
+
+    <!-- Tasks & Courses -->
+    <string name="add_task_title">Add New Task</string>
+    <string name="edit_task_title">Edit Task</string>
+    <string name="task_title_hint">Task Title</string>
+    <string name="task_course_hint">Course Code (e.g., CS-301)</string>
+    <string name="task_due_hint">Due Date (e.g., Dec 18, 2026)</string>
+    <string name="task_priority_label">Priority</string>
+    <string name="save_task_button">Save Task</string>
+    <string name="error_empty_task_title">Please enter a task title</string>
+    <string name="error_empty_course">Please enter a course code</string>
+    <string name="empty_tasks_message">No tasks yet. Tap + to add one!</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_completed">Completed</string>
+
+    <!-- Menus -->
+    <string name="menu_add_task">Add Task</string>
+    <string name="menu_toggle_theme">Dark / Light Mode</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_about">About</string>
+    <string name="menu_logout">Log Out</string>
+
+    <string name="ctx_mark_complete">Toggle Complete</string>
+    <string name="ctx_edit">Edit Task</string>
+    <string name="ctx_delete">Delete Task</string>
+    <string name="popup_details">View Details</string>
+    <string name="popup_share">Share Summary</string>
+
+    <string name="about_title">About CampusHub</string>
+    <string name="about_message">CampusHub v1.0\nBuilt with Java, XML, Material 3, SQLite, RecyclerView, ListView, TabLayout, ViewPager2, DrawerLayout, and Options/Context/Popup Menus.</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_confirm_title">Delete Task</string>
+    <string name="delete_confirm_message">Are you sure you want to delete \"%1$s\"?</string>
+    <string name="delete">Delete</string>
+
+    <!-- Course Editing -->
+    <string name="edit_course_title">Edit Course</string>
+    <string name="course_code_hint">Course Code</string>
+    <string name="course_title_hint">Course Title</string>
+    <string name="course_instructor_hint">Teacher / Instructor Name</string>
+    <string name="course_schedule_hint">Schedule</string>
+    <string name="save_course_button">Save</string>
+    <string name="error_course_fields">Please fill in all course fields</string>
+    <string name="msg_course_updated">Course updated</string>
+</resources>

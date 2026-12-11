@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_view_details"
+        android:title="@string/popup_details" />
+    <item
+        android:id="@+id/popup_edit_task"
+        android:title="@string/ctx_edit" />
+    <item
+        android:id="@+id/popup_share_task"
+        android:title="@string/popup_share" />
+    <item
+        android:id="@+id/popup_delete_task"
+        android:title="@string/ctx_delete" />
+</menu>

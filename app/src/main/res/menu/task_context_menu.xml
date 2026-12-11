@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/ctx_toggle_complete"
+        android:title="@string/ctx_mark_complete" />
+    <item
+        android:id="@+id/ctx_edit_task"
+        android:title="@string/ctx_edit" />
+    <item
+        android:id="@+id/ctx_delete_task"
+        android:title="@string/ctx_delete" />
+</menu>
